@@ -31,7 +31,10 @@ function wrapWords(node) {
 wrapWords(heading);
 const reveals = document.querySelectorAll('.intro-band > div, .section-topline, .project-card, .expertise-item, .timeline-item, .experience-heading, .testimonial, .contact-inner');
 const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-  entry.target.classList.toggle('in-view', entry.isIntersecting);
+  if (!entry.isIntersecting) return;
+  // Entrance transforms change intersection bounds; keep revealed content visible.
+  entry.target.classList.add('in-view');
+  observer.unobserve(entry.target);
 }), {threshold:.07,rootMargin:'0px 0px -20px 0px'});
 reveals.forEach((el,i) => {el.classList.add('reveal'); el.style.setProperty('--delay',`${i % 2 * 75}ms`);observer.observe(el);});
 root.classList.add('motion-ready');
@@ -46,7 +49,8 @@ const cases=[
  ['A useful AI concierge','Visitors need plans grounded in available tours, their time window and weather.','Built an Agentplace demo with a server-side TypeScript tool calling Open-Meteo. Designed short plans with sources, expandable details and alternatives.','A public independent demo based on a tour operator’s published schedule. It is not a commissioned tour-operator system.'],
  ['A booking product from scratch','Pet owners need to find a suitable stay, and vendors need availability and reservations represented correctly.','Built web and mobile booking flows with Next.js and React, handled product decisions and marketing, and spoke with potential customers at veterinary conferences.','Founder project from August 2024 to March 2025. The startup is currently paused; public source is linked on the project card.'],
  ['Visibility into engineering delivery','Release work and code reviews can become difficult to track across repositories.','Built a dashboard with merge requests, pipeline status and filters for author, component and release flow.','Internal engineering tool. This portfolio uses a conceptual illustration and excludes private URLs, source and screenshots.'],
- ['Pitwall Race Companion','What changes if a driver pits now, stays out, or moves a stop to a different lap?','Built a race companion with driver selection, historical race exploration and conditional strategy comparison. The private version includes an AI agent and authenticated API integrations.','The linked public demo uses recorded race snapshots and a scenario engine with deterministic explanations. It is separate from the private AI/API version. Scenario results are conditional estimates, not guaranteed outcomes.']
+ ['Pitwall Race Companion','What changes if a driver pits now, stays out, or moves a stop to a different lap?','Built a race companion with driver selection, historical race exploration and conditional strategy comparison. The private version includes an AI agent and authenticated API integrations.','The linked public demo uses recorded race snapshots and a scenario engine with deterministic explanations. It is separate from the private AI/API version. Scenario results are conditional estimates, not guaranteed outcomes.'],
+ ['LittleChamp','I wanted a collection of playful Android mini-games personalized for my child, with simple controls and spoken Serbian feedback for ages 3–5.','Built four mini-games in Godot with GDScript: Boba Bar, Piano Tiles, On the Pitch and Magic Water. Added GPU fluid simulation in Godot Shading Language, sensor-driven drinking, synthesized audio using Python and offline narration.','A personal, non-commercial family project that runs fully offline without ads, accounts or tracking. The preview is an actual home-screen screenshot from the personalized family build. The source repository is private.']
 ];
 const dialog=document.querySelector('.case-dialog');let lastCaseButton;
 document.querySelectorAll('.project-card').forEach((card,i)=>{

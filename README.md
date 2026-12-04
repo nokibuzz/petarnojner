@@ -35,7 +35,7 @@ The site remains a static HTML/CSS/JavaScript project. Read [DESIGN_NOTES.md](DE
 
 ## Earlier repository studies
 
-Six smaller source-only projects appear within Selected Work after the eight featured case studies: Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
+Six smaller source-only projects appear within Selected Work after the nine featured case studies: Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
 
 ## Interactive sections
 
@@ -60,3 +60,9 @@ Eight short visual passages now connect the life chapters: a shooting star, turn
 ## Video introduction
 
 `dist/introduction.css` and `dist/introduction.js` add Petar's supplied [portfolio introduction](https://youtu.be/PLa2YgZjj7Y) between client feedback and the contact section. A locally saved YouTube thumbnail appears first. The YouTube privacy-enhanced player is created only after pressing Play; closing it unloads the player, stops playback and restores focus. The external YouTube link remains available as a fallback. This section is on the main portfolio only.
+
+## LittleChamp
+
+LittleChamp is the ninth featured case study: four Android mini-games personalized for Petar's child. The summary and technology tags (Godot, GDScript, Godot Shading Language and Python) come from the project's README at https://github.com/nokibuzz/LittleChamp. The repository is private and the card labels it accordingly. `dist/assets/littlechamp-home.png` is the home-screen preview supplied by Petar from the personalized family build. The card is included in the Products filter and has its own contribution dialog.
+
+Entrance animations play once per page load. Revealed content stays visible at viewport edges to avoid a feedback loop between animated transforms and intersection detection.
