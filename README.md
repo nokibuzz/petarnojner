@@ -20,7 +20,7 @@ Open `http://localhost:4173`.
 - The autonomous agriculture engagement was described by Petar and is intentionally presented without a client name, dates or unsupported performance figures.
 - The Upwork review is quoted from Petar's connected public Upwork profile. The link leads to that profile.
 - Public source and demo links are provided where available. Harness Lab is a local prototype. Company work is summarized without internal links, screenshots or implementation secrets.
-- Pitwall Race Companion is the eighth case study. Its public demo uses historical snapshots and simulated strategies; the private AI agent and authenticated API version are described from Petar’s supplied account. The preview screenshot comes from the public repository.
+- Pitwall Race Companion is the ninth case study. Its public demo uses historical snapshots and simulated strategies; the private AI agent and authenticated API version are described from Petar’s supplied account. The preview screenshot comes from the public repository.
 - Employment corrections supplied by Petar: Hooloovoo full-stack work runs from 2022 to present, overlapping with Letzz technical leadership in 2025–2026. NetSeT and GNation are separate employers.
 - IT and HR workshops cover engineering topics and teamwork, communication and collaboration.
 - The portrait was supplied by Petar.
@@ -33,9 +33,13 @@ The opening scene moves from a photographic portrait through an anime interpreta
 
 The site remains a static HTML/CSS/JavaScript project. Read [DESIGN_NOTES.md](DESIGN_NOTES.md) for the three reviewed GitHub references, implementation scope, generated asset prompts and validation. Reduced motion and the pause button keep all content accessible without continuous animation.
 
+## ViperCue
+
+ViperCue is the second featured case study: a macOS interview coach for the HR, behavioral and technical interview workshops Petar runs. It has three workflows: an offline practice deck, AI questions anchored to a line of the candidate's CV, and an ASMA feedback recap for facilitators. The card links to the public repository (https://github.com/nokibuzz/vipercue), the 0.10.0 preview release with Intel and Apple Silicon DMGs, and the visual walkthrough. `dist/assets/vipercue-cv-practice.png` and `dist/assets/vipercue-feedbacker.png` are app captures that use a synthetic CV and synthetic workshop dialogue. The repository's Coach edition (0.10.0) is the version presented here. Inserting the card shifted the in-page `#project-N` anchors, which were updated in `index.html` and `sections.js`.
+
 ## Earlier repository studies
 
-Six smaller source-only projects appear within Selected Work after the nine featured case studies: Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
+Six smaller source-only projects appear within Selected Work after the ten featured case studies: Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
 
 ## Interactive sections
 
@@ -63,6 +67,6 @@ Eight short visual passages now connect the life chapters: a shooting star, turn
 
 ## LittleChamp
 
-LittleChamp is the ninth featured case study: four Android mini-games personalized for Petar's child. The summary and technology tags (Godot, GDScript, Godot Shading Language and Python) come from the project's README at https://github.com/nokibuzz/LittleChamp. The repository is private and the card labels it accordingly. `dist/assets/littlechamp-home.png` is the home-screen preview supplied by Petar from the personalized family build. The card is included in the Products filter and has its own contribution dialog.
+LittleChamp is the tenth featured case study: four Android mini-games personalized for Petar's child. The summary and technology tags (Godot, GDScript, Godot Shading Language and Python) come from the project's README at https://github.com/nokibuzz/LittleChamp. The repository is private and the card labels it accordingly. `dist/assets/littlechamp-home.png` is the home-screen preview supplied by Petar from the personalized family build. The card is included in the Products filter and has its own contribution dialog.
 
 Entrance animations play once per page load. Revealed content stays visible at viewport edges to avoid a feedback loop between animated transforms and intersection detection.
