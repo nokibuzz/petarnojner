@@ -37,6 +37,10 @@ The site remains a static HTML/CSS/JavaScript project. Read [DESIGN_NOTES.md](DE
 
 ViperCue is the second featured case study: a macOS interview coach for the HR, behavioral and technical interview workshops Petar runs. It has three workflows: an offline practice deck, AI questions anchored to a line of the candidate's CV, and an ASMA feedback recap for facilitators. The card links to the public repository (https://github.com/nokibuzz/vipercue), the 0.10.0 preview release with Intel and Apple Silicon DMGs, and the visual walkthrough. `dist/assets/vipercue-cv-practice.png` and `dist/assets/vipercue-feedbacker.png` are app captures that use a synthetic CV and synthetic workshop dialogue. The repository's Coach edition (0.10.0) is the version presented here. Inserting the card shifted the in-page `#project-N` anchors, which were updated in `index.html` and `sections.js`.
 
+## Bootscope
+
+Bootscope is the third featured case study: a read-only MCP server in Java 21 and Spring AI that lets an AI agent diagnose a running Spring Boot application through Actuator. The card links to the public repository (https://github.com/nokibuzz/bootscope), the eval report (`EVAL.md`) and ADR-004. `dist/assets/bootscope-triage.gif` is a vhs recording of the bundled `faulty-shop` demo; the app, its faults and the planted secrets are synthetic. The figures on the card (13 injected faults, one tool call, 58% lower cost per correct decision than curl, no planted secret in the model's context) come from the v0.1.0 run in `EVAL.md`, with one model and one demo app. Inserting the card shifted the in-page `#project-N` anchors and the contribution dialog entries, which were updated in `index.html`, `sections.js` and `motion.js`.
+
 ## Earlier repository studies
 
 Six smaller source-only projects appear within Selected Work after the ten featured case studies: Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.

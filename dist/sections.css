@@ -30,3 +30,4 @@ html.motion-paused .archive-card{opacity:1!important;transform:none!important;tr
 @media(prefers-reduced-motion:reduce){.archive-card{opacity:1!important;transform:none!important;transition:none!important}.archive-visual img{scale:1!important}}
 
 .archive-card:nth-child(3n+2){transition-delay:80ms}.archive-card:nth-child(3n+3){transition-delay:160ms}
+.project-image-bootscope{background:#1e1e2e}.project-image-bootscope img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top}.project-image-bootscope .image-label{font-size:9px;letter-spacing:.08em}
