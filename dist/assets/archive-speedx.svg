@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
-  <title id="title">zm skill concept illustration</title>
-  <desc id="desc">A long message becomes a short result with a clear next step.</desc>
+  <title id="title">Speedx agent skills concept illustration</title>
+  <desc id="desc">Skills make conversations with AI agents faster to review.</desc>
   <rect width="960" height="500" fill="#1d2d22"/>
   <path d="M0 80H960M0 160H960M0 240H960M0 320H960M0 400H960M120 0V500M240 0V500M360 0V500M480 0V500M600 0V500M720 0V500M840 0V500" stroke="#b2d88a" opacity=".09"/>
   <rect x="95" y="110" width="320" height="280" rx="14" fill="#2e4433" stroke="#6f9460"/>
   <path d="M140 160h190M140 197h230M140 234h165M140 271h215M140 308h185M140 345h125" stroke="#aac29e" stroke-width="12" stroke-linecap="round" opacity=".62"/>
   <path d="M465 250h80m-25-25 25 25-25 25" fill="none" stroke="#c7f36d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="595" y="145" width="265" height="210" rx="14" fill="#c7f36d"/>
-  <text x="640" y="268" fill="#1d2d22" font-family="Arial, sans-serif" font-size="100" font-weight="700" letter-spacing="-12">zm</text>
+  <text x="615" y="264" fill="#1d2d22" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-3">Speedx</text>
   <path d="M640 300h145" stroke="#1d2d22" stroke-width="9" stroke-linecap="round" opacity=".55"/>
 </svg>
