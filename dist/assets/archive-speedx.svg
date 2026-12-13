@@ -7,6 +7,6 @@
   <path d="M140 160h190M140 197h230M140 234h165M140 271h215M140 308h185M140 345h125" stroke="#aac29e" stroke-width="12" stroke-linecap="round" opacity=".62"/>
   <path d="M465 250h80m-25-25 25 25-25 25" fill="none" stroke="#c7f36d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="595" y="145" width="265" height="210" rx="14" fill="#c7f36d"/>
-  <text x="615" y="264" fill="#1d2d22" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-3">Speedx</text>
+  <text x="615" y="264" fill="#1d2d22" font-family="Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-3">$speedx</text>
   <path d="M640 300h145" stroke="#1d2d22" stroke-width="9" stroke-linecap="round" opacity=".55"/>
 </svg>
