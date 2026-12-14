@@ -60,3 +60,10 @@ html.motion-paused .archive-card{opacity:1!important;transform:none!important;tr
 .project-card.compact{grid-column:span 2;display:grid;grid-template-columns:.85fr 1.15fr;min-height:0}.project-card.compact[hidden]{display:none}.project-card.compact .project-image{height:auto;min-height:265px}.project-card.compact .project-body{padding:34px 40px 28px}.project-card.compact .project-body h3{margin-top:14px}
 @media(max-width:1100px){.project-card.compact{grid-column:auto;display:flex}.project-card.compact .project-image{height:250px;min-height:0}.project-card.compact .project-body{padding:31px 34px 28px}}
 @media(max-width:510px){.project-card.compact .project-body{padding:26px 24px}}
+
+.project-image-prank{background:radial-gradient(ellipse at 45% 45%,#7643b2,#321750 65%,#180f2d)}
+.project-image-prank img{position:absolute;top:46%;left:50%;height:min(80%,400px);width:auto;max-width:37%;object-fit:contain;transform:translate(-50%,-50%);border:2px solid #ffffff45;border-radius:18px;box-shadow:0 16px 36px #10082099}
+.project-image-prank img:first-child{left:26%;transform:translate(-50%,-50%) rotate(-10deg) scale(.84)}
+.project-image-prank img:nth-child(2){left:74%;transform:translate(-50%,-50%) rotate(10deg) scale(.84)}
+.project-image-prank .image-label{font-size:9px;letter-spacing:.08em}
+@media(max-width:760px){.prank-card.featured .project-image{height:360px;min-height:360px}.project-image-prank img{border-radius:13px}.project-image-prank .image-label{left:24px}}
