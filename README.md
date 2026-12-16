@@ -57,7 +57,7 @@ Bootscope is the third featured case study: a read-only MCP server in Java 21 an
 
 ## Earlier repository studies
 
-Six smaller projects follow the fifteen case studies. They include Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
+Six smaller projects follow the sixteen case studies. They include Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
 
 ## Interactive sections
 
@@ -89,6 +89,6 @@ LittleChamp is the fourteenth featured case study: four Android mini-games perso
 
 ## Prank Funner
 
-[Prank Funner](https://nokibuzz.github.io/petarnojner/#prank-funner) follows LittleChamp. Both cards appear under Products and Games. The three screenshots show the Android menu, Retro Screen Crush and Web Rush from the store listing. The source and builds stay private.
+[Prank Funner](https://nokibuzz.github.io/petarnojner/#prank-funner) follows LittleChamp. Both cards appear alongside Reef Riders under Products and Android games. The three screenshots show the Android menu, Retro Screen Crush and Web Rush from the store listing. The source and builds stay private.
 
 Entrance animations play once per page load. Revealed content stays visible at viewport edges to avoid a feedback loop between animated transforms and intersection detection.

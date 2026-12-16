@@ -32,3 +32,20 @@ filterButtons.forEach(button => button.addEventListener('click', () => {
   });
   archiveGrid.hidden = ![...archiveGrid.querySelectorAll('.archive-card')].some(card => !card.hidden);
 }));
+
+const trailer = document.querySelector('.reef-preview video');
+if (trailer && 'IntersectionObserver' in window) {
+  let offeredPreview = false;
+  trailer.addEventListener('play', () => { offeredPreview = true; });
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) {
+      trailer.pause();
+    } else if (entry.intersectionRatio >= 0.5 && !offeredPreview &&
+        !document.documentElement.classList.contains('motion-paused') &&
+        !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+      offeredPreview = true;
+      trailer.play().catch(() => {});
+    }
+  }, { threshold: [0, 0.5] });
+  visibility.observe(trailer);
+}
