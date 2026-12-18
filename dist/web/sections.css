@@ -79,7 +79,7 @@ html.motion-paused .archive-card{opacity:1!important;transform:none!important;tr
 .reef-preview {
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, #093e585c, #07322fb8), url("games/reef-riders/shore.webp") center / cover, #10504b;
+  background: linear-gradient(135deg, #093e585c, #07322fb8), url("../games/reef-riders/shore.webp") center / cover, #10504b;
 }
 .reef-preview video {
   display: block;
