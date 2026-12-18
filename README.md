@@ -2,7 +2,21 @@
 
 A public static portfolio for freelance clients and engineering teams. The site is written in English for an international audience and uses only HTML, CSS and JavaScript.
 
-Live site: https://nokibuzz.github.io/petarnojner/
+Live site: https://nokibuzz.github.io/petarnojner/ (terminal view) · https://nokibuzz.github.io/petarnojner/web/ (web view)
+
+## Layout
+
+- `dist/` (site root) is the **terminal view**: the portfolio as a ViperTerm session. `index.html`, `styles.css`,
+  `app.js` (prompt, commands, scroll-run blocks, panel, palette, quiz), `fx.js` (snow, matrix, snake, ASCII portrait)
+  and `data.js` (projects, quiz, links). Its own images are in `dist/assets/`; shared images come from `dist/web/assets/`.
+  A sticky `$ startx · open web view` button, the footer and the `startx` command lead to the web view. vipernox is a
+  scripted guide; no AI model runs on the page.
+- `dist/web/` is the **web view**: the classic portfolio described below, unchanged apart from paths and a
+  `>_ terminal` link in the navigation.
+- `dist/upwork/` and `dist/games/` stay at the root so links already shared keep working.
+  `dist/life.html` redirects to `web/life.html`, and an old root link with a hash such as `#viperterm` is sent to
+  `web/#viperterm`.
+- `tools/ascii.py` regenerates `dist/assets/portrait-ascii.js` from `dist/assets/portrait.jpg` (run it from `dist/`).
 
 ## Local preview
 
@@ -12,7 +26,7 @@ From this directory:
 python3 -m http.server 4173 --directory dist
 ```
 
-Open `http://localhost:4173`.
+Open `http://localhost:4173` for the terminal and `http://localhost:4173/web/` for the web view.
 
 ## Content notes
 
@@ -35,7 +49,7 @@ The site remains a static HTML/CSS/JavaScript project. Read [DESIGN_NOTES.md](DE
 
 ## ViperTerm
 
-ViperTerm is the first featured case study at [#viperterm](https://nokibuzz.github.io/petarnojner/#viperterm): a macOS terminal for the user's own zsh or bash, built with Electron, xterm.js, node-pty and React. Tabs show the state of Claude Code, Codex and other agents. Side panels hold Dev Inbox cards, a Chromium browser that returns to the requested page after a sign-in, environment links built from URL templates, and an activity log. The card links to the public repository (https://github.com/nokibuzz/viperterm) and its releases. It states the limits shown in the repository README: an early release, one universal app for Apple Silicon and Intel, ad-hoc signed and not notarized. The test figures in the contribution dialog (89 unit tests, a 76-check scripted run of the released app on an Intel Mac with zsh and 75 with bash, not yet run on Apple Silicon hardware or against a real Company Portal) come from the v0.6.0 release. The card's download link points to the v0.7.0 DMG; update it with each release. `dist/assets/viperterm-promo.gif` is a trailer the app plays and records itself (`VIPERTERM_DEMO=promo`, 840 px, 10 fps, about 53 s) with a throwaway HOME: title card fade-in, zoom into the window, `vt snow`, `vt matrix`, `vt quiz`, the Matrix and Viper themes, a scripted stand-in agent, Dev Inbox's synthetic data, Go to anything and an end card. The image label says the data is synthetic and the agent a stand-in. On this card the bottom shade and the icon overlay are hidden so the captions stay readable. It shows no username or hostname. `dist/assets/viperterm-workspace.png` is the older still demo scene, kept for reference. `dist/assets/viperterm-icon.png` is the app icon.
+ViperTerm is the first featured case study at [#viperterm](https://nokibuzz.github.io/petarnojner/#viperterm): a macOS terminal for the user's own zsh or bash, built with Electron, xterm.js, node-pty and React. Tabs show the state of Claude Code, Codex and other agents. Side panels hold Dev Inbox cards, a Chromium browser that returns to the requested page after a sign-in, environment links built from URL templates, and an activity log. The card links to the public repository (https://github.com/nokibuzz/viperterm) and its releases. It states the limits shown in the repository README: an early release, one universal app for Apple Silicon and Intel, ad-hoc signed and not notarized. The test figures in the contribution dialog (89 unit tests, a 76-check scripted run of the released app on an Intel Mac with zsh and 75 with bash, not yet run on Apple Silicon hardware or against a real Company Portal) come from the v0.6.0 release. The card's download link points to the v0.7.0 DMG; update it with each release. `dist/web/assets/viperterm-promo.gif` is a trailer the app plays and records itself (`VIPERTERM_DEMO=promo`, 840 px, 10 fps, about 53 s) with a throwaway HOME: title card fade-in, zoom into the window, `vt snow`, `vt matrix`, `vt quiz`, the Matrix and Viper themes, a scripted stand-in agent, Dev Inbox's synthetic data, Go to anything and an end card. The image label says the data is synthetic and the agent a stand-in. On this card the bottom shade and the icon overlay are hidden so the captions stay readable. It shows no username or hostname. `dist/web/assets/viperterm-workspace.png` is the older still demo scene, kept for reference. `dist/web/assets/viperterm-icon.png` is the app icon.
 
 Card order and anchors: ViperTerm, UniteDesk, Bootscope, ViperCue, Speedx and a compact Dev Inbox card come first. The other cards keep their order. ViperTerm has the permanent ID `viperterm`. Every other card now carries its `project-N` ID explicitly in `index.html`, with the same number it had before the reorder, so existing deep links still land on the same project. The `cases` array in `motion.js` follows card order, not IDs.
 
@@ -45,7 +59,7 @@ The fifth case study at [#speedx](https://nokibuzz.github.io/petarnojner/#speedx
 
 ## ViperCue
 
-ViperCue is the fourth featured case study: a macOS interview coach for the HR, behavioral and technical interview workshops Petar runs. It has three workflows: an offline practice deck, AI questions anchored to a line of the candidate's CV, and an ASMA feedback recap for facilitators. The card links to the public repository (https://github.com/nokibuzz/vipercue), the 0.10.0 preview release with Intel and Apple Silicon DMGs, and the visual walkthrough. `dist/assets/vipercue-cv-practice.png` and `dist/assets/vipercue-feedbacker.png` are app captures that use a synthetic CV and synthetic workshop dialogue. The repository's Coach edition (0.10.0) is the version presented here. Its anchor is `#project-1`.
+ViperCue is the fourth featured case study: a macOS interview coach for the HR, behavioral and technical interview workshops Petar runs. It has three workflows: an offline practice deck, AI questions anchored to a line of the candidate's CV, and an ASMA feedback recap for facilitators. The card links to the public repository (https://github.com/nokibuzz/vipercue), the 0.10.0 preview release with Intel and Apple Silicon DMGs, and the visual walkthrough. `dist/web/assets/vipercue-cv-practice.png` and `dist/web/assets/vipercue-feedbacker.png` are app captures that use a synthetic CV and synthetic workshop dialogue. The repository's Coach edition (0.10.0) is the version presented here. Its anchor is `#project-1`.
 
 ## Dev Inbox
 
@@ -53,7 +67,7 @@ Dev Inbox is the sixth case study, shown as a compact full-width card after Spee
 
 ## Bootscope
 
-Bootscope is the third featured case study: a read-only MCP server in Java 21 and Spring AI that lets an AI agent diagnose a running Spring Boot application through Actuator. The card links to the public repository (https://github.com/nokibuzz/bootscope), the eval report (`EVAL.md`), the dev.to write-up and ADR-004. Bootscope is listed in the official MCP Registry as `io.github.nokibuzz/bootscope` and on Glama (https://glama.ai/mcp/servers/nokibuzz/bootscope). `dist/assets/bootscope-triage.gif` is a vhs recording of the bundled `faulty-shop` demo; the app, its faults and the planted secrets are synthetic. The figures on the card (13 injected faults, one tool call, 58% lower cost per correct decision than curl, no planted secret in the model's context) come from the v0.1.0 run in `EVAL.md`, with one model and one demo app. Its anchor is `#project-2`.
+Bootscope is the third featured case study: a read-only MCP server in Java 21 and Spring AI that lets an AI agent diagnose a running Spring Boot application through Actuator. The card links to the public repository (https://github.com/nokibuzz/bootscope), the eval report (`EVAL.md`), the dev.to write-up and ADR-004. Bootscope is listed in the official MCP Registry as `io.github.nokibuzz/bootscope` and on Glama (https://glama.ai/mcp/servers/nokibuzz/bootscope). `dist/web/assets/bootscope-triage.gif` is a vhs recording of the bundled `faulty-shop` demo; the app, its faults and the planted secrets are synthetic. The figures on the card (13 injected faults, one tool call, 58% lower cost per correct decision than curl, no planted secret in the model's context) come from the v0.1.0 run in `EVAL.md`, with one model and one demo app. Its anchor is `#project-2`.
 
 ## Earlier repository studies
 
@@ -61,11 +75,11 @@ Six smaller projects follow the sixteen case studies. They include Insightful, B
 
 ## Interactive sections
 
-`dist/sections.css` and `dist/sections.js` add project entrances, scroll-colored lettering, timeline reveals, workshop motion, a six-step engineering walkthrough and a contact topic selector. The selector prepares an email with relevant prompts; it never sends mail automatically. All animation honors the global pause button and the operating system’s reduced-motion preference.
+`dist/web/sections.css` and `dist/web/sections.js` add project entrances, scroll-colored lettering, timeline reveals, workshop motion, a six-step engineering walkthrough and a contact topic selector. The selector prepares an email with relevant prompts; it never sends mail automatically. All animation honors the global pause button and the operating system’s reduced-motion preference.
 
 ## Publishing
 
-Push to `main`. The GitHub Pages workflow publishes `dist/` automatically. The public Pages address is configured as the repository homepage. A custom domain can be attached in GitHub Pages after the domain is registered and its DNS is under Petar’s control.
+Push to `main`. The GitHub Pages workflow publishes `dist/web/` automatically. The public Pages address is configured as the repository homepage. A custom domain can be attached in GitHub Pages after the domain is registered and its DNS is under Petar’s control.
 
 ## Upwork-safe showcase
 
@@ -73,7 +87,7 @@ Push to `main`. The GitHub Pages workflow publishes `dist/` automatically. The p
 
 ## My life
 
-`dist/life.html` is a separate illustrated life story, linked from the main navigation, mobile menu and hero. Nine chronological chapters cover 1996, 2003, 2011, 2013, 2015, 2018, 2020, 2022 and 2023, using dates supplied by Petar. Fatherhood in 2023 was explicitly confirmed. Chapter links support direct URLs such as `life.html#year-2013`.
+`dist/web/life.html` is a separate illustrated life story, linked from the main navigation, mobile menu and hero. Nine chronological chapters cover 1996, 2003, 2011, 2013, 2015, 2018, 2020, 2022 and 2023, using dates supplied by Petar. Fatherhood in 2023 was explicitly confirmed. Chapter links support direct URLs such as `life.html#year-2013`.
 
 `life.css` and `life.js` provide the planet formation entrance, symbolic SVG scenes, animated supplied portraits, scroll transitions, particles, active year navigation and progress. The portraits are present-day photographs, labeled as such; the childhood and family scenes are illustrations. No historical photographs or game screenshots are implied. The standalone page has its own motion control and respects the device's reduced-motion preference. Scrolling stays native; clicking a year aligns its chapter in the viewport.
 
@@ -81,11 +95,11 @@ Eight short visual passages now connect the life chapters: a shooting star, turn
 
 ## Video introduction
 
-`dist/introduction.css` and `dist/introduction.js` add Petar's supplied [portfolio introduction](https://youtu.be/PLa2YgZjj7Y) between client feedback and the contact section. A locally saved YouTube thumbnail appears first. The YouTube privacy-enhanced player is created only after pressing Play; closing it unloads the player, stops playback and restores focus. The external YouTube link remains available as a fallback. This section is on the main portfolio only.
+`dist/web/introduction.css` and `dist/web/introduction.js` add Petar's supplied [portfolio introduction](https://youtu.be/PLa2YgZjj7Y) between client feedback and the contact section. A locally saved YouTube thumbnail appears first. The YouTube privacy-enhanced player is created only after pressing Play; closing it unloads the player, stops playback and restores focus. The external YouTube link remains available as a fallback. This section is on the main portfolio only.
 
 ## LittleChamp
 
-LittleChamp is the fourteenth featured case study: four Android mini-games personalized for Petar's child. The summary and technology tags (Godot, GDScript, Godot Shading Language and Python) come from the project's README at https://github.com/nokibuzz/LittleChamp. The repository is private and the card labels it accordingly. `dist/assets/littlechamp-home.png` is the home-screen preview supplied by Petar from the personalized family build. The card is included in the Products filter and has its own contribution dialog.
+LittleChamp is the fourteenth featured case study: four Android mini-games personalized for Petar's child. The summary and technology tags (Godot, GDScript, Godot Shading Language and Python) come from the project's README at https://github.com/nokibuzz/LittleChamp. The repository is private and the card labels it accordingly. `dist/web/assets/littlechamp-home.png` is the home-screen preview supplied by Petar from the personalized family build. The card is included in the Products filter and has its own contribution dialog.
 
 ## Prank Funner
 
