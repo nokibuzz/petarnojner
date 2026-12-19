@@ -469,7 +469,7 @@
         case 'rm': return ok('<span class="o-err">nice try.</span> Nothing here is deletable, not even the bugs.');
         case 'vim': case 'vi': case 'nano': case 'emacs': case 'code': return ok('This is a portfolio, not an editor. <span class="dim">(:q works, though)</span>');
         case 'java': return ok('openjdk version "21" · petar: 8+ years on the JVM · <a href="#java" data-run="vt java">vt java</a>');
-        case 'mvn': case 'gradle': case './mvnw': case './gradlew': return ok('[INFO] Tests run: 89, Failures: 0\n<span class="o-ok">[INFO] BUILD SUCCESS</span> <span class="dim">(ViperTerm’s 89 unit tests, to be fair — they’re TypeScript)</span>');
+        case 'mvn': case 'gradle': case './mvnw': case './gradlew': return ok('[INFO] Tests run: 109, Failures: 0\n<span class="o-ok">[INFO] BUILD SUCCESS</span> <span class="dim">(ViperTerm’s 109 unit tests, to be fair — they’re TypeScript)</span>');
         case 'npm': case 'pnpm': case 'yarn': return ok('> petar@8.0.0 dev\n<span class="o-ok">ready</span> on http://localhost:portfolio');
         case 'echo': return ok(esc(t.slice(1).join(' ')));
         case 'date': return ok(new Date().toString());
