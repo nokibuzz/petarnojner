@@ -25,7 +25,7 @@ window.PROJECTS = [
     media: { src: 'web/assets/viperterm-promo.gif', alt: 'ViperTerm trailer: the viper’s eye opens, the viper strikes, a stand-in agent needs you and Vipi’s eyes burn, a failing test passes and the viper celebrates, Dev Inbox, Go to anything, vt matrix, vt snow and vt quiz', label: 'TRAILER · SYNTHETIC DATA · STAND-IN AGENT' },
     links: [
       { label: 'Source', href: GH + 'viperterm' },
-      { label: 'Download 0.8.0 (.dmg)', href: GH + 'viperterm/releases/download/v0.8.0/ViperTerm-0.8.0-universal.dmg' },
+      { label: 'Download 0.8.1 (.dmg)', href: GH + 'viperterm/releases/download/v0.8.1/ViperTerm-0.8.1-universal.dmg' },
       { label: 'All releases', href: GH + 'viperterm/releases' },
     ],
   },
