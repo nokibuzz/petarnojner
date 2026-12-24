@@ -27,8 +27,8 @@
     games: 'fun', play: 'fun', themes: 'fun',
     hire: 'contact', email: 'contact', mail: 'contact', talk: 'contact',
   };
-  const THEMES = ['viper', 'graphite', 'matrix', 'daylight'];
-  const THEME_META = { viper: ['#0b100d', '#3ddc84', 0.06], graphite: ['#232323', null, 0], matrix: ['#000000', '#39ff6a', 0.06], daylight: ['#f6f8f4', '#1f8f55', 0.09] };
+  const THEMES = ['viper', 'graphite', 'matrix', 'daylight', 'midnight'];
+  const THEME_META = { viper: ['#0b100d', '#3ddc84', 0.06], graphite: ['#232323', null, 0], matrix: ['#000000', '#39ff6a', 0.06], daylight: ['#f6f8f4', '#1f8f55', 0.09], midnight: ['#141923', null, 0] };
   const FILTERS = ['all', 'agentic', 'products', 'systems', 'games', 'oss'];
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

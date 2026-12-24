@@ -9,7 +9,7 @@ window.PROJECTS = [
     id: 'viperterm', name: 'ViperTerm', year: '2026', status: 'open source', cats: ['agentic', 'products'], featured: true,
     kind: 'Terminal & agent workspace',
     tagline: 'A terminal for your own shell that also shows which coding agent needs you.',
-    summary: 'ViperTerm runs your zsh or bash with your own dotfiles, in tabs and splits. Each tab names what runs in it, such as Claude Code · Refund idempotency key, and shows whether the agent is working, waiting for your turn or asking for you. This page is built to look and feel like it.',
+    summary: 'ViperTerm runs your zsh or bash with your own dotfiles, in tabs and splits. Each tab names what runs in it, such as Claude Code · Refund idempotency key, and shows whether the agent is working, waiting for your turn or asking for you. The Midnight theme is built for long sessions, Dev Inbox can be turned off, and Vipi starts a quiet 15-minute focus period. This page is built to look and feel like it.',
     did: [
       'Designed and built the whole app: Electron, xterm.js, node-pty and React.',
       'Agent-aware tabs for Claude Code, Codex, Gemini CLI, Cursor Agent, opencode and Aider.',
@@ -25,7 +25,7 @@ window.PROJECTS = [
     media: { src: 'web/assets/viperterm-promo.gif', alt: 'ViperTerm trailer: the viper’s eye opens, the viper strikes, a stand-in agent needs you and Vipi’s eyes burn, a failing test passes and the viper celebrates, Dev Inbox, Go to anything, vt matrix, vt snow and vt quiz', label: 'TRAILER · SYNTHETIC DATA · STAND-IN AGENT' },
     links: [
       { label: 'Source', href: GH + 'viperterm' },
-      { label: 'Download 0.8.1 (.dmg)', href: GH + 'viperterm/releases/download/v0.8.1/ViperTerm-0.8.1-universal.dmg' },
+      { label: 'Download 0.8.2 (.dmg)', href: GH + 'viperterm/releases/download/v0.8.2/ViperTerm-0.8.2-universal.dmg' },
       { label: 'All releases', href: GH + 'viperterm/releases' },
     ],
   },
