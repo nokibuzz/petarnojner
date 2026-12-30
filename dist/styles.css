@@ -70,6 +70,35 @@ body.panel-open .win { margin-right: calc(var(--panel-w) + 12px); max-width: non
 .tab[data-state="needs"] .tab-state { color: var(--bad); }
 .tab-add { color: var(--accent); }
 .tab.pop { animation: pop .5s ease; }
+.tab-badge { position: relative; display: flex; align-items: center; justify-content: center; gap: 6px; flex: none; }
+.tab-icon { width: 14px; height: 14px; flex: none; }
+
+/* The viper's eye from the app icon, cropped to the eye, fading out at the edges. */
+.viper-eye { --w: 36px; display: inline-block; flex: none; width: var(--w); height: calc(var(--w) * .6); background: url('assets/viper-eye.png') no-repeat; background-size: calc(var(--w) * 1.28) auto; background-position: calc(var(--w) * -.17) calc(var(--w) * -.385); -webkit-mask-image: radial-gradient(ellipse closest-side, #000 58%, transparent); mask-image: radial-gradient(ellipse closest-side, #000 58%, transparent); }
+.tab-icon.viper-eye { --w: 22px; width: var(--w); height: calc(var(--w) * .6); }
+.tab-section { display: none; }
+
+/* Wide screens: tabs on the side, as in ViperTerm 0.9. */
+@media (min-width: 1000px) {
+  .win { display: grid; grid-template-columns: 208px minmax(0, 1fr); grid-template-rows: auto 1fr auto; align-content: start; }
+  .chrome { display: contents; }
+  .titlebar { grid-column: 1 / -1; grid-row: 1; position: sticky; top: 0; z-index: 21; background: var(--chrome); border-bottom: 1px solid var(--border); border-radius: 12px 12px 0 0; }
+  .tabs { grid-column: 1; grid-row: 2 / 4; align-self: start; position: sticky; top: 37px; height: calc(100vh - 37px); flex-direction: column; gap: 4px; padding: 8px; overflow: hidden auto; background: var(--chrome); border-right: 1px solid var(--border); box-shadow: 8px 0 22px -16px #000a; }
+  .scrollback { grid-column: 2; grid-row: 2; }
+  .promptbar { grid-column: 2; grid-row: 3; }
+  .tab { display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 9px; align-items: center; flex: none; padding: 6px 8px; text-align: left; white-space: nowrap; border: 1px solid transparent; border-radius: 9px; }
+  .tab.active { background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 16%, var(--raised)), var(--raised) 60%); border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); }
+  .tab-badge { grid-row: 1 / 3; width: 30px; height: 30px; border-radius: 9px; background: var(--bg); border: 1px solid var(--border); }
+  .tab-badge .tab-icon { width: 17px; height: 17px; }
+  .tab-badge .viper-eye { --w: 28px; width: var(--w); height: calc(var(--w) * .6); }
+  .tab-badge .dot { position: absolute; right: -3px; bottom: -3px; }
+  .tab-name, .tab-state { overflow: hidden; text-overflow: ellipsis; line-height: 1.35; }
+  .tab-section { display: grid; }
+  body.panel-open .win { grid-template-columns: 48px minmax(0, 1fr); }
+  body.panel-open .tabs { padding: 6px 4px; }
+  body.panel-open .tab { grid-template-columns: 30px; padding: 4px; }
+  body.panel-open .tab-name, body.panel-open .tab-state { display: none; }
+}
 @keyframes pop { 0% { transform: translateY(8px); opacity: 0; } 100% { transform: none; opacity: 1; } }
 
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; background: var(--muted); }
