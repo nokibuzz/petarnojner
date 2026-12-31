@@ -71,7 +71,7 @@ Bootscope is the third featured case study: a read-only MCP server in Java 21 an
 
 ## Earlier repository studies
 
-Six smaller projects follow the sixteen case studies. They include Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
+Six smaller projects follow the seventeen case studies. They include Insightful, BidApplication, youtube-testing, movie-catalog, single-pass-assembler and Compiler-for-micro-Java. Their cards link to repository README instructions. The SVG thumbnails are conceptual illustrations made for this portfolio; they are not screenshots of running applications.
 
 ## Interactive sections
 

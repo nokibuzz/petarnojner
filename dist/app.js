@@ -213,8 +213,6 @@
       enqueue(b);
     }
   }, { rootMargin: '0px 0px -22% 0px' });
-  if (state.anim) blocks.forEach((b) => runIO.observe(b));
-  else blocks.forEach(finish);
 
   function countUp(el) {
     const to = Number(el.dataset.count), suf = el.dataset.suffix || '';
@@ -274,6 +272,9 @@
     if (img && !img.src) img.src = img.dataset.src;
   }
   new IntersectionObserver((es, io) => { if (es.some((e) => e.isIntersecting)) { loadPromo(); io.disconnect(); } }, { rootMargin: '600px' }).observe($('.promo'));
+
+  if (state.anim) blocks.forEach((b) => runIO.observe(b));
+  else blocks.forEach(finish);
 
   /* ───────── where the reader is ───────── */
   const order = ['boot', ...SECTIONS.map((s) => s.id)];
@@ -549,7 +550,7 @@
     ext.href = first ? first.href : window.LINKS.classic;
     $('#panel-body').innerHTML = `
       <p class="p-kind">${esc(p.kind)} · ${esc(p.status)}</p>
-      <h2>${esc(p.name)}</h2>
+      <h2>${p.icon ? `<img src="${esc(p.icon)}" alt="" width="40" height="40"> ` : ''}${esc(p.name)}</h2>
       <p class="p-tag">${esc(p.tagline)}</p>
       ${p.media ? `<figure><img src="${p.media.src}" alt="${esc(p.media.alt)}" loading="lazy"><figcaption>${esc(p.media.label)}</figcaption></figure>` : ''}
       ${p.summary ? `<p>${esc(p.summary)}</p>` : ''}

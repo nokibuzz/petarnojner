@@ -97,6 +97,23 @@ window.PROJECTS = [
     links: [{ label: 'Source', href: GH + 'dev-inbox' }, { label: 'Design decisions', href: GH + 'dev-inbox/tree/main/docs/adr' }],
   },
   {
+    id: 'viper-oncall', name: 'ViperOnCall', year: '2026', status: 'open source', cats: ['agentic', 'products', 'systems'], featured: true,
+    kind: 'Incident management',
+    icon: 'web/assets/viper-oncall.png',
+    tagline: 'From alert to tested fix.',
+    summary: 'ViperOnCall is a local desk for the person on call. It turns Jira incidents, Grafana alerts, logs and deployments into one prioritized list. It groups the same problem across environments and shows what needs attention first.',
+    did: [
+      'Built rules for routine checks. AI receives masked evidence only when the engineer requests analysis.',
+      'Required a failing test for each proposed fix. The test must pass with the fix in a sandbox without network access.',
+      'Stored confirmed solutions in Confluence and used page versions to coordinate work between engineers.',
+      'Added daily, planning and grooming views, plus an on-call training simulation in Java.',
+    ],
+    stack: ['Node.js', 'Java 21', 'MCP', 'JavaScript', 'CSS'],
+    media: { src: 'web/assets/viper-oncall-incidents.png', alt: 'ViperOnCall demo showing six incidents and two urgent production alerts', label: 'INCIDENT DESK · SYNTHETIC DATA' },
+    note: 'The demo and evaluations use synthetic data. Engineers approve each ticket, branch and merge request.',
+    links: [{ label: 'Source', href: GH + 'viper-oncall' }, { label: 'Evaluations', href: GH + 'viper-oncall/blob/main/EVAL.md' }],
+  },
+  {
     id: 'agri-iot', name: 'Autonomous agriculture IoT', year: 'client', status: 'client work', cats: ['systems'],
     kind: 'Connected systems',
     tagline: 'Software for smart tractors working in real fields.',

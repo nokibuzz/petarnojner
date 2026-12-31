@@ -96,3 +96,17 @@ html.motion-paused .archive-card{opacity:1!important;transform:none!important;tr
   .reef-card.featured .reef-preview { min-height: 382px; }
   .reef-preview video { height: 350px; }
 }
+
+.oncall-card .project-image {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #183a29, #0c1918);
+}
+.oncall-card .project-image img {
+  position: absolute;
+  width: 94%;
+  height: 94%;
+  object-fit: contain;
+}
+.oncall-card .project-body h3 { display: flex; align-items: center; gap: 12px; }
+.oncall-card h3 img { flex: none; }
