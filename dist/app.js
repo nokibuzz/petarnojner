@@ -51,6 +51,7 @@
 
   /* ───────── projects ───────── */
   const P = window.PROJECTS;
+  const catalog = [window.VIPER, ...P];
   const statusClass = (s) => ({ 'open source': 's-open', 'public demo': 's-demo', 'client work': 's-client', private: 's-private', founder: 's-founder', prototype: 's-proto' }[s] || '');
   function renderProjects() {
     const featured = P.filter((p) => p.featured);
@@ -329,7 +330,7 @@
     ...SECTIONS.map((s) => s.cmd),
     'vt whoami --anime', 'vt whoami --photo', 'vt whoami --ascii', 'vt help', 'startx', 'vt web',
     ...FILTERS.slice(1).map((f) => `vt projects --${f}`),
-    ...P.map((p) => `vt open ${p.id}`),
+    ...catalog.map((p) => `vt open ${p.id}`),
     'vt matrix', 'vt snow', 'vt snake', 'vt quiz', ...THEMES.map((t) => `vt theme ${t}`),
     'vt trace on', 'vt trace off', 'vt motion on', 'vt motion off',
     'help', 'clear', 'whoami', 'git log', 'ls', 'sudo hire petar', 'java -version',
@@ -425,7 +426,7 @@
     if (!q) return null;
     const k = q.toLowerCase().replace(/[^a-z0-9]/g, '');
     const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-    return P.find((p) => norm(p.id) === k || norm(p.name) === k) || P.find((p) => norm(p.id).startsWith(k) || norm(p.name).startsWith(k)) || P.find((p) => norm(p.name).includes(k));
+    return catalog.find((p) => norm(p.id) === k || norm(p.name) === k) || P.find((p) => norm(p.id).startsWith(k) || norm(p.name).startsWith(k)) || P.find((p) => norm(p.name).includes(k));
   }
 
   function helpText() {
@@ -544,19 +545,24 @@
   let lastFocus = null;
   function openPanel(p) {
     const first = p.links && p.links[0];
-    const addr = first ? first.href.replace(/^https?:\/\//, '') : `nokibuzz.github.io/petarnojner/#${p.id}`;
+    const addr = first ? new URL(first.href, location.href).href.replace(/^https?:\/\//, '') : `nokibuzz.github.io/petarnojner/#${p.id}`;
     $('#panel-addr').textContent = addr;
     const ext = $('#panel-ext');
     ext.href = first ? first.href : window.LINKS.classic;
     $('#panel-body').innerHTML = `
       <p class="p-kind">${esc(p.kind)} · ${esc(p.status)}</p>
       <h2>${p.icon ? `<img src="${esc(p.icon)}" alt="" width="40" height="40"> ` : ''}${esc(p.name)}</h2>
-      <p class="p-tag">${esc(p.tagline)}</p>
+      ${p.members ? '' : `<p class="p-tag">${esc(p.tagline)}</p>`}
       ${p.media ? `<figure><img src="${p.media.src}" alt="${esc(p.media.alt)}" loading="lazy"><figcaption>${esc(p.media.label)}</figcaption></figure>` : ''}
       ${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
       ${p.did ? `<h3>what I did</h3><ul>${p.did.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
       ${p.facts ? `<h3>measured</h3><ul class="facts">${p.facts.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
-      <h3>stack</h3><div class="stack">${p.stack.map((s) => `<span>${esc(s)}</span>`).join('')}</div>
+      ${p.members ? `<div class="viper-projects">${p.members.map((id) => {
+        const project = P.find((item) => item.id === id);
+        return `<button data-open="${esc(id)}"><strong>${esc(project.name)} →</strong>
+          <span>${esc(project.tagline)}</span></button>`;
+      }).join('')}</div>` : ''}
+      ${p.stack ? `<h3>stack</h3><div class="stack">${p.stack.map((s) => `<span>${esc(s)}</span>`).join('')}</div>` : ''}
       ${p.note ? `<p class="p-note">${esc(p.note)}</p>` : ''}
       ${p.links.length ? `<div class="p-links">${p.links.map((l, i) => `<a class="btn ${i === 0 ? 'primary' : ''}" href="${l.href}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</div>` : ''}
       <p class="p-cmd">% vt open ${esc(p.id)} · <kbd>esc</kbd> closes · <a href="#" data-run="vt projects">all projects</a></p>`;
@@ -581,7 +587,7 @@
   let palItems = [], palSel = 0;
   const PAL_ALL = [
     ...SECTIONS.map((s) => ({ g: 'go', label: s.cmd, hint: s.hint, run: s.cmd })),
-    ...P.map((p) => ({ g: 'project', label: p.name, hint: p.tagline, run: `vt open ${p.id}` })),
+    ...catalog.map((p) => ({ g: 'project', label: p.name, hint: p.tagline, run: `vt open ${p.id}` })),
     { g: 'fun', label: 'vt matrix', hint: 'green rain', run: 'vt matrix' },
     { g: 'fun', label: 'vt snow', hint: 'toggle snow', run: 'vt snow' },
     { g: 'fun', label: 'vt snake', hint: 'the viper mini game', run: 'vt snake' },

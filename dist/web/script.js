@@ -17,7 +17,7 @@ mobileMenu?.querySelectorAll('a').forEach(link => {
 });
 
 const filterButtons = [...document.querySelectorAll('.filter')];
-const projectCards = [...document.querySelectorAll('.project-card, .archive-card')];
+const projectCards = [...document.querySelectorAll('.project-card, .archive-card, .viper-collection')];
 const archiveGrid = document.querySelector('.archive-grid');
 
 filterButtons.forEach(button => button.addEventListener('click', () => {

@@ -4,6 +4,14 @@
 const SITE = 'https://nokibuzz.github.io/petarnojner/';
 const GH = 'https://github.com/nokibuzz/';
 
+window.VIPER = {
+  id: 'viper', name: 'Viper', kind: 'Agentic projects', status: 'open source',
+  icon: 'web/assets/viper-oncall.png',
+  tagline: 'ViperTerm · ViperOnCall · ViperCue',
+  members: ['viperterm', 'viper-oncall', 'vipercue'],
+  links: [{ label: 'Web collection', href: 'web/#viper' }],
+};
+
 window.PROJECTS = [
   {
     id: 'viperterm', name: 'ViperTerm', year: '2026', status: 'open source', cats: ['agentic', 'products'], featured: true,
