@@ -37,7 +37,7 @@ window.PROJECTS = [
     facts: ['157 unit tests', '146-check scripted run of the real app', 'universal macOS app, Linux x86_64 packages'],
     stack: ['Electron', 'xterm.js', 'TypeScript', 'React', 'node-pty', 'Shell integration'],
     note: 'The Mac app is ad-hoc signed, not notarized; Linux is tested in containers only. The trailer uses synthetic data and a scripted stand-in agent.',
-    media: { src: 'web/assets/viperterm-promo.gif', alt: 'ViperTerm trailer: the viper’s eye opens, the viper strikes, a stand-in agent needs you and Vipi’s eyes burn, a failing test passes and the viper celebrates, Dev Inbox, Go to anything, vt matrix, vt snow and vt quiz', label: 'TRAILER · SYNTHETIC DATA · STAND-IN AGENT' },
+    media: { src: 'web/assets/viperterm-promo.gif', alt: 'ViperTerm 1.1 trailer: the viper’s eye opens, the viper strikes, a stand-in agent needs you and Vipi’s eyes burn, a failing test passes and the viper celebrates, a build ends in another tab, all tabs share one screen, a picture opens over the terminal, the load widget, vt matrix, vt snow and the viper’s lesson', label: 'TRAILER · SYNTHETIC DATA · STAND-IN AGENT' },
     links: [
       { label: 'Source', href: GH + 'viperterm' },
       { label: 'Download 1.1.0 (.dmg)', href: GH + 'viperterm/releases/download/v1.1.0/ViperTerm-1.1.0-universal.dmg' },
